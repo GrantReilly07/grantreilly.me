@@ -12,7 +12,7 @@ A personal project website deployed with Azure Static Web Apps.
   1,024 cells have no shadows or transitions.
 - `projects/project-two/` is Met Color: a continuous color wheel, manual RGB inputs,
   and an artwork matcher with images and full Met collection records.
-- `projects/project-three/index.html` is an explicitly unfinished project template.
+- `projects/project-three/index.html` showcases Nightfall, a Roblox maze horror game in development.
 - `api/` contains Azure Static Web Apps API routes for the LED matrix and Met Color projects.
 
 ## LED matrix API
